@@ -1,0 +1,9 @@
+.gradle/
+**/build/
+local.properties
+app/google-services.json
+functions/node_modules/
+functions/.secret.local
+*.jks
+*.keystore
+service-account*.json
